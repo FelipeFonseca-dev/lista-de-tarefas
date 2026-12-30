@@ -8,6 +8,16 @@ function criarRisco(item) {
     })
 };
 
+function criarRemover(item) {
+    let remover = document.createElement("button")
+    remover.textContent = "X";
+    item.appendChild(remover);
+
+    remover.addEventListener("click", function(){
+        item.remove("item")
+    })
+}
+
 
 function criarLista() {
     let texto = caixa.value
@@ -17,7 +27,10 @@ function criarLista() {
         itemLista.textContent = texto;
         lista.appendChild(itemLista);
 
+        
+        criarRemover(itemLista)
         criarRisco(itemLista)
+        
 
         caixa.value = '';
         caixa.focus();
