@@ -1,4 +1,63 @@
+body{
+    margin: 0;
+    background-color: #F8F9FA ;
+    text-align: center;
+}
+
+header{
+    background-color: blueviolet;
+    padding: 20px;
+}
+
+main {
+    max-width: 500px;
+    padding: 20px;
+    margin: 0px auto;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+}
+
+
+.grande{
+    padding: 10px;
+    margin: 8px;
+    border-radius: 8px;
+}
+
+.grande.roxo {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+li{
+    list-style: none;
+    padding: 10px 0;
+    border-bottom: 1px solid blueviolet;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
 .risco {
     text-decoration: line-through;
-    
+
+}
+
+.botaoX {
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    margin-left: 10px;
+    cursor: pointer;
 }

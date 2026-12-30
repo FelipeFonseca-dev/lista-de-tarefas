@@ -11,6 +11,7 @@ function criarRisco(item) {
 function criarRemover(item) {
     let remover = document.createElement("button")
     remover.textContent = "X";
+    remover.classList.add("botaoX")
     item.appendChild(remover);
 
     remover.addEventListener("click", function(){
